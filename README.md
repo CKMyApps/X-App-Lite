@@ -5,6 +5,6 @@ A lightweight bilingual (EN/EL) companion for X. No API keys, backend, or indepe
 ## Deploy
 Upload the **files inside this folder** to the root of `CKMyApps/X-App-Lite` (branch `main`); keep your existing `LICENSE` and `terms.html`. GitHub Pages: Settings → Pages → Deploy from a branch → main → /(root). No custom domain needed.
 
-No service worker is installed in this clean version to avoid stale cache. PWA installation depends on browser support. Existing service worker from older versions may need unregistering in browser site data.
+The app supports browser installation and stores a copy of the public application shell for offline access after the first successful online load. It requests fresh versions whenever the network is available. Opening X to publish, search or view profiles still requires Internet access. Drafts remain in the browser’s local storage. PWA installation depends on browser support.
 
 Independent project; not affiliated with X Corp.
